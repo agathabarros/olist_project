@@ -1,3 +1,5 @@
+🇧🇷 Português | [🇺🇸 English](README.en.md)
+
 # Análise de E-commerce - Dataset Olist
 
 ## Sobre o Projeto
